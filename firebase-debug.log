@@ -1,0 +1,103 @@
+[debug] [2025-08-17T10:01:09.274Z] ----------------------------------------------------------------------
+[debug] [2025-08-17T10:01:09.277Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\mensa\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2025-08-17T10:01:09.277Z] CLI Version:   14.12.0
+[debug] [2025-08-17T10:01:09.277Z] Platform:      win32
+[debug] [2025-08-17T10:01:09.277Z] Node Version:  v22.17.1
+[debug] [2025-08-17T10:01:09.277Z] Time:          Sun Aug 17 2025 10:01:09 GMT+0000 (Greenwich Mean Time)
+[debug] [2025-08-17T10:01:09.277Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-17T10:01:09.446Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-17T10:01:09.447Z] > authorizing via signed-in user (mensahignatius658@gmail.com)
+[debug] [2025-08-17T10:01:09.447Z] [iam] checking project e-medical-clinic for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-08-17T10:01:09.448Z] Checked if tokens are valid: true, expires at: 1755425888582
+[debug] [2025-08-17T10:01:09.448Z] Checked if tokens are valid: true, expires at: 1755425888582
+[debug] [2025-08-17T10:01:09.449Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions [none]
+[debug] [2025-08-17T10:01:09.449Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions x-goog-quota-user=projects/e-medical-clinic
+[debug] [2025-08-17T10:01:09.449Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-17T10:01:10.886Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions 200
+[debug] [2025-08-17T10:01:10.886Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-17T10:01:10.887Z] Checked if tokens are valid: true, expires at: 1755425888582
+[debug] [2025-08-17T10:01:10.887Z] Checked if tokens are valid: true, expires at: 1755425888582
+[debug] [2025-08-17T10:01:10.887Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/e-medical-clinic [none]
+[debug] [2025-08-17T10:01:11.722Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/e-medical-clinic 200
+[debug] [2025-08-17T10:01:11.722Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/e-medical-clinic {"projectId":"e-medical-clinic","projectNumber":"598850570443","displayName":"3E Medical Clinic","name":"projects/e-medical-clinic","resources":{"hostingSite":"e-medical-clinic","realtimeDatabaseInstance":"e-medical-clinic-default-rtdb"},"state":"ACTIVE","etag":"1_9363e9d9-4564-4cea-bdd3-21e97660a810"}
+[info] 
+[info] === Deploying to 'e-medical-clinic'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-08-17T10:01:11.728Z] Checked if tokens are valid: true, expires at: 1755425888582
+[debug] [2025-08-17T10:01:11.728Z] Checked if tokens are valid: true, expires at: 1755425888582
+[debug] [2025-08-17T10:01:11.728Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions [none]
+[debug] [2025-08-17T10:01:11.728Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-08-17T10:01:13.582Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions 200
+[debug] [2025-08-17T10:01:13.583Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions {"name":"projects/598850570443/sites/e-medical-clinic/versions/cede7da65c97417f","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[e-medical-clinic]: beginning deploy... 
+[info] i  hosting[e-medical-clinic]: found 477995 files in . 
+[debug] [2025-08-17T10:02:44.778Z] [hosting] uploading with 200 concurrency
+[debug] [2025-08-17T10:02:44.781Z] [hosting] hash cache [] not populated
+[debug] [2025-08-17T10:02:44.903Z] Error: EBUSY: resource busy or locked, open 'C:\Users\mensa\ntuser.dat.LOG2'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-17T10:02:44.904Z] Error: EBUSY: resource busy or locked, open 'C:\Users\mensa\NTUSER.DAT'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-17T10:02:44.905Z] Error: EBUSY: resource busy or locked, open 'C:\Users\mensa\ntuser.dat.LOG1'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-17T10:02:44.914Z] Error: EISDIR: illegal operation on a directory, read
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-17T10:09:11.376Z] ----------------------------------------------------------------------
+[debug] [2025-08-17T10:09:11.380Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\mensa\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2025-08-17T10:09:11.380Z] CLI Version:   14.12.0
+[debug] [2025-08-17T10:09:11.380Z] Platform:      win32
+[debug] [2025-08-17T10:09:11.380Z] Node Version:  v22.17.1
+[debug] [2025-08-17T10:09:11.381Z] Time:          Sun Aug 17 2025 10:09:11 GMT+0000 (Greenwich Mean Time)
+[debug] [2025-08-17T10:09:11.381Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-17T10:09:11.613Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-17T10:09:11.613Z] > authorizing via signed-in user (mensahignatius658@gmail.com)
+[debug] [2025-08-17T10:09:11.614Z] [iam] checking project e-medical-clinic for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-08-17T10:09:11.615Z] Checked if tokens are valid: false, expires at: 1755425888582
+[debug] [2025-08-17T10:09:11.615Z] Checked if tokens are valid: false, expires at: 1755425888582
+[debug] [2025-08-17T10:09:11.615Z] > refreshing access token with scopes: []
+[debug] [2025-08-17T10:09:11.617Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-08-17T10:09:11.617Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-17T10:09:12.362Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-08-17T10:09:12.362Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-17T10:09:12.370Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions [none]
+[debug] [2025-08-17T10:09:12.370Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions x-goog-quota-user=projects/e-medical-clinic
+[debug] [2025-08-17T10:09:12.370Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-17T10:09:13.611Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions 200
+[debug] [2025-08-17T10:09:13.611Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/e-medical-clinic:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-17T10:09:13.612Z] Checked if tokens are valid: true, expires at: 1755428951362
+[debug] [2025-08-17T10:09:13.612Z] Checked if tokens are valid: true, expires at: 1755428951362
+[debug] [2025-08-17T10:09:13.613Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/e-medical-clinic [none]
+[debug] [2025-08-17T10:09:14.497Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/e-medical-clinic 200
+[debug] [2025-08-17T10:09:14.498Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/e-medical-clinic {"projectId":"e-medical-clinic","projectNumber":"598850570443","displayName":"3E Medical Clinic","name":"projects/e-medical-clinic","resources":{"hostingSite":"e-medical-clinic","realtimeDatabaseInstance":"e-medical-clinic-default-rtdb"},"state":"ACTIVE","etag":"1_9363e9d9-4564-4cea-bdd3-21e97660a810"}
+[info] 
+[info] === Deploying to 'e-medical-clinic'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2025-08-17T10:09:14.509Z] Checked if tokens are valid: true, expires at: 1755428951362
+[debug] [2025-08-17T10:09:14.509Z] Checked if tokens are valid: true, expires at: 1755428951362
+[debug] [2025-08-17T10:09:14.510Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions [none]
+[debug] [2025-08-17T10:09:14.510Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2025-08-17T10:09:16.031Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions 200
+[debug] [2025-08-17T10:09:16.031Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/e-medical-clinic/versions {"name":"projects/598850570443/sites/e-medical-clinic/versions/ba2961b09a7b09a9","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[e-medical-clinic]: beginning deploy... 
+[info] i  hosting[e-medical-clinic]: found 478006 files in . 
+[debug] [2025-08-17T10:10:57.078Z] [hosting] uploading with 200 concurrency
+[debug] [2025-08-17T10:10:57.079Z] [hosting] hash cache [] not populated
+[debug] [2025-08-17T10:10:57.245Z] Error: EBUSY: resource busy or locked, open 'C:\Users\mensa\ntuser.dat.LOG2'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-17T10:10:57.246Z] Error: EBUSY: resource busy or locked, open 'C:\Users\mensa\ntuser.dat.LOG1'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-17T10:10:57.247Z] Error: EBUSY: resource busy or locked, open 'C:\Users\mensa\NTUSER.DAT'
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-08-17T10:10:57.263Z] Error: EISDIR: illegal operation on a directory, read
+[error] 
+[error] Error: An unexpected error has occurred.
